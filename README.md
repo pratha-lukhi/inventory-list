@@ -5,6 +5,13 @@ The **Inventory List Analyzer** is a Python-based project that helps users manag
 
 Users can enter item names, categories, and quantities. The program then generates an inventory summary and performs different operations to analyze the entered data.
 
+🎥 Explanation Video
+https://drive.google.com/drive/folders/1vC60LxDhNKM6mlMbrGpVd6aFB2lElzJ3
+
+
+## 🔗 Project Link
+[Click here to view Inventory List Analyzer](https://onlinegdb.com/WYpRQibOG6)
+
 ## 🎯 Project Objectives
 - To understand Python lists and dictionaries.
 - To accept multiple inputs from users.
@@ -54,8 +61,7 @@ Users can enter item names, categories, and quantities. The program then generat
 6. Choose whether to add more items (Y/N).
 7. View the Inventory Summary Report.
 
-## 🔗 Project Link
-[Click here to view Inventory List Analyzer](https://onlinegdb.com/WYpRQibOG6)
+
 
 ## 📊 Expected Output
 The program displays:
